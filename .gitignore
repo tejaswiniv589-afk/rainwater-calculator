@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.db
+.env
+
+# Virtual environment
+.venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
